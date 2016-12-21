@@ -6,18 +6,30 @@ Application provides tools for automated email marketing. It allows you to impor
 
 1. Navigate to Marketing > Create New Campaign
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step1.PNG)
+
 2. Fill in the campaign name and subject of the email. (Invalid or missing content in the fields will result in warning alerts under the fields and in the “Confirmation” -page. The only requirement for the name and subject is that they must be over 2 characters long) You can navigate through the process via the breadcrumbs and/or the green buttons labeled “Next” and “Previous”.
+
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step2.PNG)
 
 3. By clicking on the “Choose” -button under “Mailing lists” you open the below window. Here you can choose any of the existing mailing lists. The emails contained in these mailing lists will be the emails receiving your email campaign.
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step3.PNG)
+
 4. By clicking “Import” in the above window the below window will be shown. Here you can import an existing mailing list from your computer. For now the only supported format is .csv.
+
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step4.PNG)
 
  Contacts will be created from the contacts in the imported csv file. Contacts are saved in the database. The “Reset” -   button resets the information on the page, emptying all the input-fields.
  Before importing a list, it must be named (same name can’t be given to different lists).
 
 5. Next part is choosing the template for your campaign. The user is shown thumbnails of the existing templates in the database. Templates are created using html, mainly with html tables. Before a template is chosen, the user can’t access “content” page for modifying the content of the template. Once a template it chosen, disabled (grey) “Next”-button will turn green and can be used for navigation.
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step5.PNG)
+
 6. Choosing another template after modifying content will revert all the changes that have been made to the content: If you choose a template, navigate to another point of the process and come back to click on a new template you are prompted with the following message.
+
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step6.PNG)
 
 7. On the content page you can edit the content of your campaign. In this template the header is in the red box. You can only edit the text of the header, but not its color, font or style. This is achieved by the following html:
 
@@ -30,6 +42,8 @@ Application provides tools for automated email marketing. It allows you to impor
 
 We set contenteditable to true, which allows the user to edit the text. Another important part is the text-align: center, this sets the header always in the center in every device that is viewing the email. 
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step7.PNG)
+
 The main contents of the email is modified using TinyMCE plugin. The user can use bold, italics, align the text and add links by clicking on the “chain/link” icon. To add modifiable paragraph to a template, paragraph is put inside a div class “editable”. 
 
 `<div class=”editable”>
@@ -39,16 +53,21 @@ The main contents of the email is modified using TinyMCE plugin. The user can us
 
 8. On the schedule page the user can choose when the campaign will be sent. The first thing you can choose is the time. From the calendar you can choose the date. By clicking “Set current time” the email will be sent right away when you have confirmed the campaign in the last part of the process. 
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step8.PNG)
+
  The user can also choose to send a test email if the user wants to see how the email looks like when sent. This  functionality does not work yet!
 
  The campaign is sent to the backend, where it will be sent to SendGrid one day before the scheduled time (if the scheduled time is greater than 1 day).
 
 9. On the confirmation page the user will see the ready email and all the information about the campaign. By clicking “Confirm” -button the campaign will be sent. If something has not been filled the user will be informed with an alert message. “Confirm” -button is disabled until all the required fields are filled.
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step9.PNG)
+
 10. After clicking “Confirm” -button, the user will be redirected to the marketing-overview page with a success message.
 
-## Technical specifications
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/step10.PNG)
 
+## Technical specifications
 
 ### Frontend
 
@@ -200,13 +219,17 @@ Because Sendgrid only stores the activities, such as clicks and opens for 7 days
 
 ## Frontend:
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/frontend_deployment.PNG)
+
 ## Backend:
 
-
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/backend_deployment.PNG)
 
 # Maintenance & Operations Guide
 
 ## Architecture diagram
+
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/architecture_diagram.PNG)
 
 ### Known bugs
 
