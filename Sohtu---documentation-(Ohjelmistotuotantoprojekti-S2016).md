@@ -114,6 +114,7 @@ Models in .src/app/models:
   modified-template.model
   template.model
 
+![](https://github.com/nadeka/sohtu/blob/develop/documentation%20pictures/component_diagram.png)
 
 ### Backend
 
