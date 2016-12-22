@@ -124,82 +124,20 @@ Currently, the following requests are supported:
 
 -POST /email-campaigns
 
-Parameters:
-content: The email as html
-mailingLists: The id’s of the selected mailing lists as an array
-name: Email campaign name
-schedule: The scheduled date for the campaign
-status: Status of the campaign
-subject: The subject to be used in the email
-template: Id of the used template
-
-Example request:
-
-`{`
-`"content":"<h1>10% Off</h1>",`
-`"mailingLists":[1],`
-`"name": "Winter2016SeasonSale",`
-`"schedule":"2016-12-06T22:10:54.155Z",`
-`"status":"pending",`
-`"subject":"10% Off Selected Items",`
-`"template":"1"`
-`}`
-
-Example response:
-
-`{`
-  `"id": 19,`
-  `"templateId": 1,`
-  `"name": "Winter2016SeasonSale",`
-  `"subject": "10% Off Selected Items",`
-  `"content": "<h1>10% Off</h1>",`
-  `"schedule": "2016-12-06T22:10:54.155Z",`
-  `"createdAt": "2016-12-16T11:33:26.160Z",`
-  `"updatedAt": "2016-12-16T11:33:26.160Z",`
-  `"status": "pending",`
-  `"mailingLists": [`
-	`{`
-  	`"id": 1,`
-  	`"name": "List 1",`
-  	`"description": "Description 1",`
-  	`"createdAt": "2016-12-16T08:21:54.328Z",`
-  	`"updatedAt": "2016-12-16T08:21:54.328Z",`
-  	`"members": [`
-    	`{`
-      	`"id": 1,`
-      	`"firstName": "Salli",`
-      	`"lastName": "Saarenpää",`
-      	`"email": "salli.saarenpää@gmail.com",`
-      	`"telephone": "0400 123 456",`
-      	`"gender": "Female",`
-      	`"createdAt": "2016-12-16T08:21:54.300Z",`
-      	`"updatedAt": "2016-12-16T08:21:54.300Z"`
-    	`},`
-    	`{`
-      	`"id": 2,`
-      	`"firstName": "Pekka",`
-      	`"lastName": "Pouta",`
-      	`"email": "pekka.pouta@hotmail.com",`
-      	`"telephone": "050 5433 343",`
-      	`"gender": "Male",`
-      	`"createdAt": "2016-12-16T08:21:54.309Z",`
-      	`"updatedAt": "2016-12-16T08:21:54.309Z"`
-    	`}`
-  	`]`
-	`}`
-  `]`
-`}`
-
 -POST /mailing-lists
-
-Example request:
-
-Example response:
-
 -GET /mailing-lists
+-GET /mailing-lists/{id}
 
-Example response:
+-POST /contacts
+-GET /contacts
+-GET /contacts/{id}
 
+-POST /log-messages
+-GET /log-messages
+
+-GET /templates
+
+Check the API documentation for more information.
 
 ## SendGrid
 
