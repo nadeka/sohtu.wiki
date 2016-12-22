@@ -123,6 +123,7 @@ We use Node.js and the Hapi.js framework in the server. The database queries are
 Currently, the following requests are supported:
 
 -POST /email-campaigns
+-POST /email-campaigns/test
 
 -POST /mailing-lists
 -GET /mailing-lists
